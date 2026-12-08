@@ -19,7 +19,7 @@ export default function HomePage() {
     <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
       <section className="rounded-[2rem] bg-[#fbf5f2] px-6 py-14 text-center sm:px-12 sm:py-20">
         <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-rose-800">
-          Make room for a lovely day
+          Free guides and templates to seat every guest without the stress.
         </p>
         <h1 className="mx-auto max-w-3xl font-serif text-4xl leading-tight text-stone-800 sm:text-6xl">
           Plan your wedding seating chart, the easy way
