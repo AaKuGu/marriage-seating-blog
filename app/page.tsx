@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/posts";
+import { siteUrl } from "@/lib/site";
 
 export const metadata = {
   title: "Plan your wedding seating chart, the easy way",
   description:
     "Find practical wedding seating guides and download a free seating chart template.",
   openGraph: {
+    url: siteUrl,
     title: "Plan your wedding seating chart, the easy way",
     description:
       "Find practical wedding seating guides and download a free seating chart template.",

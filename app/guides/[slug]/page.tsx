@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getAllPosts, getHeadings, getPost } from "@/lib/posts";
+import { siteUrl } from "@/lib/site";
 
 type GuidePageProps = { params: Promise<{ slug: string }> };
 
@@ -22,6 +23,7 @@ export async function generateMetadata({
     title: post.title,
     description: post.description,
     openGraph: {
+      url: `${siteUrl}/guides/${post.slug}`,
       title: post.title,
       description: post.description,
       type: "article",
