@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   },
   description:
     "Thoughtful guides and a free template for planning your wedding seating chart.",
+  verification: {
+    google: "8NTY0fzCMEUN75ofl9UNeSIxNubSaTS-pczpz4zgjyA",
+  },
   openGraph: {
     type: "website",
     siteName: "SeatingChart",
