@@ -24,12 +24,6 @@ export default function HomePage() {
         <h1 className="mx-auto max-w-3xl font-serif text-4xl leading-tight text-stone-800 sm:text-6xl">
           Plan your wedding seating chart, the easy way
         </h1>
-        <Link
-          className="mt-8 inline-flex rounded-full bg-rose-800 px-7 py-3.5 text-base font-medium text-white transition-colors hover:bg-rose-900"
-          href="/free-template"
-        >
-          Get the free template
-        </Link>
       </section>
       <section className="mx-auto mt-16 max-w-3xl">
         <div className="mb-7 flex items-end justify-between gap-4">

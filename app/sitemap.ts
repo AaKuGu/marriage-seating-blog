@@ -7,14 +7,7 @@ const siteUrl =
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = [
-    "",
-    "/guides",
-    "/free-template",
-    "/about",
-    "/contact",
-    "/privacy-policy",
-  ];
+  const pages = ["", "/guides", "/about", "/contact", "/privacy-policy"];
   const staticPages = pages.map((page) => ({
     url: `${siteUrl}${page}`,
     lastModified: new Date(),

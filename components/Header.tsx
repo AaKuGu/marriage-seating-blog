@@ -20,12 +20,6 @@ export function Header() {
           >
             Guides
           </Link>
-          <Link
-            className="rounded-full bg-rose-800 px-4 py-2.5 text-white transition-colors hover:bg-rose-900"
-            href="/free-template"
-          >
-            Free Template
-          </Link>
         </div>
       </nav>
     </header>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
-import { TemplateCTA } from "@/components/TemplateCTA";
 import { getAllPosts, getHeadings, getPost } from "@/lib/posts";
 
 type GuidePageProps = { params: Promise<{ slug: string }> };
@@ -82,7 +81,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
         <MDXRemote
           source={post.content}
           components={{
-            TemplateCTA,
             h2: ({ children, ...props }) => {
               const heading = headings[headingIndex.current++];
               return (
@@ -93,9 +91,6 @@ export default async function GuidePage({ params }: GuidePageProps) {
             },
           }}
         />
-      </div>
-      <div className="mt-12">
-        <TemplateCTA />
       </div>
     </article>
   );
