@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | SeatingChart",
   },
   description:
-    "Thoughtful guides and a free template for planning your wedding seating chart.",
+    "Free, step-by-step guides to help you plan and organize your wedding seating chart without the stress.",
   verification: {
     google: "8NTY0fzCMEUN75ofl9UNeSIxNubSaTS-pczpz4zgjyA",
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: "SeatingChart",
     title: "SeatingChart | Wedding Seating Guides",
     description:
-      "Thoughtful guides and a free template for planning your wedding seating chart.",
+      "Free, step-by-step guides to help you plan and organize your wedding seating chart without the stress.",
   },
 };
 
